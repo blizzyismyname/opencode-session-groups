@@ -1,0 +1,10 @@
+id = "session-groups"
+name = "Session Groups"
+version = "0.1.0"
+contract = "1.15"
+description = "Organize sessions into colored groups and subgroups from a side panel."
+entry = "init.js"
+license = "MIT"
+
+[[stores]]
+name = "session-groups"
