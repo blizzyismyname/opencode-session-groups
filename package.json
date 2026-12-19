@@ -1,0 +1,10 @@
+{
+  "name": "opencode-session-groups",
+  "version": "0.1.0",
+  "description": "Organize sessions into colored groups and subgroups from a side panel.",
+  "license": "MIT",
+  "exports": {
+    "./gui-experimental": "./plugin.toml",
+    "./package.json": "./package.json"
+  }
+}
